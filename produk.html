@@ -6,6 +6,7 @@
     <title>Produk Cucur Sundariyah - Website UMKM</title>
     <link rel="stylesheet" href="css/style.css" />
     <script src="js/app.js" defer></script>
+    <script type="module" src="js/catalog-api.js"></script>
   </head>
   <body>
     <a class="skip-link" href="#konten">Lewati ke konten utama</a>
@@ -44,13 +45,18 @@
 
       <section class="section" aria-labelledby="produk-dinamis-title">
         <div class="section-header">
-          <p class="eyebrow">Data JavaScript</p>
+          <p class="eyebrow">Data JSON</p>
           <h2 id="produk-dinamis-title">Produk dari Data Lokal</h2>
-          <p id="produk-ringkasan">
-            Data produk akan dimuat melalui JavaScript.
+          <p
+            id="catalog-status"
+            class="catalog-status"
+            aria-live="polite"
+          >
+            Produk belum dimuat.
           </p>
+          <p id="produk-ringkasan">Menunggu data produk.</p>
           <p id="produk-unggulan">
-            Produk unggulan akan ditentukan melalui JavaScript.
+            Produk unggulan akan muncul setelah data dimuat.
           </p>
         </div>
         <div
@@ -89,7 +95,7 @@
             aria-pressed="false"
           >
             Paket tester
-          </button>+
+          </button>
         </div>
         <div
           id="produk-dinamis"

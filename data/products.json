@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cucur",
+    "nama": "Cucur",
+    "kategori": "Camilan harian",
+    "harga": 2000,
+    "stok": 25,
+    "unggulan": true,
+    "deskripsi": "Rasa klasik gula aren lokal.",
+    "gambar": "assets/images/cucur.jpeg"
+  },
+  {
+    "id": "klepon",
+    "nama": "Klepon",
+    "kategori": "Camilan harian",
+    "harga": 3000,
+    "stok": 4,
+    "unggulan": true,
+    "deskripsi": "Sensasi gula meleleh di mulut.",
+    "gambar": "assets/images/klepon.jpeg"
+  },
+  {
+    "id": "onde-onde",
+    "nama": "Onde onde",
+    "kategori": "Camilan harian",
+    "harga": 2000,
+    "stok": 0,
+    "unggulan": false,
+    "deskripsi": "Bulat sempurna dan padat berisi.",
+    "gambar": "assets/images/onde-onde.jpeg"
+  },
+  {
+    "id": "wajik",
+    "nama": "Wajik",
+    "kategori": "Paket acara",
+    "harga": 2500,
+    "stok": 12,
+    "unggulan": false,
+    "deskripsi": "Ketan manis gula merah dengan aroma pandan khas.",
+    "gambar": "assets/images/wajik.jpeg"
+  }
+]

@@ -757,3 +757,42 @@ fieldset[aria-invalid="true"] {
 .button-secondary:hover {
   background: var(--color-surface);
 }
+
+/* P13 - Status katalog (loading, success, empty, error) dan gambar kartu produk */
+.catalog-status {
+  display: inline-block;
+  margin: 0 0 var(--space-2);
+  padding: 0.4rem var(--space-2);
+  color: var(--color-text);
+  font-weight: 700;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+.catalog-status.loading {
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+  border-style: dashed;
+}
+.catalog-status.success {
+  color: var(--color-success);
+  border-color: var(--color-success);
+}
+.catalog-status.empty {
+  color: var(--color-muted);
+  border-style: dashed;
+}
+.catalog-status.error {
+  color: var(--color-error);
+  border-color: var(--color-error-border);
+}
+.js-product-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  max-height: 18rem;
+  margin-bottom: var(--space-2);
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+}
